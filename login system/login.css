@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 10px;
+}
+
+.auth-container {
+  max-width: 380px;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.auth-container.hidden {
+  display: none;
+}
+
+.auth-card {
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.25);
+}
+
+.auth-card h2 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 9px;
+  border: 2px solid #e0e0e0;
+  border-radius: 5px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 6px rgba(102, 126, 234, 0.2);
+}
+
+.character-buttons {
+  margin-top: 15px;
+  padding: 15px;
+  background-color: #f8f9ff;
+  border-radius: 8px;
+  border: 1px solid #e8ebff;
+}
+
+.buttons-compact {
+  display: flex;
+  gap: 10px;
+}
+
+.button-section {
+  flex: 1;
+}
+
+.button-section h4 {
+  font-size: 11px;
+  color: #667eea;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-bottom: 8px;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.char-btn {
+  background-color: white;
+  color: #667eea;
+  padding: 6px 8px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+  transition: 0.2s;
+  flex: 0 0 calc(20% - 4px);
+  min-width: 28px;
+  text-align: center;
+}
+
+.char-btn:hover {
+  background-color: #667eea;
+  color: white;
+  border-color: #667eea;
+  transform: scale(1.05);
+}
+
+.number-btn {
+  background-color: #fef5e7;
+  color: #e74c3c;
+  border-color: #f8c471;
+}
+
+.number-btn:hover {
+  background-color: #e74c3c;
+  color: white;
+  border-color: #e74c3c;
+}
+
+.letter-btn {
+  background-color: #e7f7ff;
+  color: #3498db;
+  border-color: #b3d9f2;
+}
+
+.letter-btn:hover {
+  background-color: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.auth-btn {
+  padding: 11px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.login-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+}
+
+.signup-btn, .register-btn {
+  background-color: transparent;
+  color: #667eea;
+  border: 2px solid #667eea;
+}
+
+.signup-btn:hover, .register-btn:hover {
+  background-color: #f0f4ff;
+  transform: translateY(-1px);
+}

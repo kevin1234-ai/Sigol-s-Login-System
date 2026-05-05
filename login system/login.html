@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <title>Login System</title>
+</head>
+<body>
+    <!-- Login Form -->
+    <div class="auth-container" id="loginView">
+      <div class="auth-card">
+        <h2>Login</h2>
+        <form id="loginForm">
+          <div class="input-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter Username" required>
+          </div>
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter Password" required>
+          </div>
+          
+          <div class="character-buttons">
+            <div class="buttons-compact">
+              <div class="button-section">
+                <h4>Numbers</h4>
+                <div class="button-row">
+                  <button type="button" class="char-btn number-btn" data-char="0" data-type="number">0</button>
+                  <button type="button" class="char-btn number-btn" data-char="1" data-type="number">1</button>
+                  <button type="button" class="char-btn number-btn" data-char="2" data-type="number">2</button>
+                  <button type="button" class="char-btn number-btn" data-char="3" data-type="number">3</button>
+                  <button type="button" class="char-btn number-btn" data-char="4" data-type="number">4</button>
+                  <button type="button" class="char-btn number-btn" data-char="5" data-type="number">5</button>
+                  <button type="button" class="char-btn number-btn" data-char="6" data-type="number">6</button>
+                  <button type="button" class="char-btn number-btn" data-char="7" data-type="number">7</button>
+                  <button type="button" class="char-btn number-btn" data-char="8" data-type="number">8</button>
+                  <button type="button" class="char-btn number-btn" data-char="9" data-type="number">9</button>
+                </div>
+              </div>
+              
+              <div class="button-section">
+                <h4>Letters</h4>
+                <div class="button-row">
+                  <button type="button" class="char-btn letter-btn" data-char="A" data-type="letter">A</button>
+                  <button type="button" class="char-btn letter-btn" data-char="B" data-type="letter">B</button>
+                  <button type="button" class="char-btn letter-btn" data-char="C" data-type="letter">C</button>
+                  <button type="button" class="char-btn letter-btn" data-char="D" data-type="letter">D</button>
+                  <button type="button" class="char-btn letter-btn" data-char="E" data-type="letter">E</button>
+                  <button type="button" class="char-btn letter-btn" data-char="F" data-type="letter">F</button>
+                  <button type="button" class="char-btn letter-btn" data-char="G" data-type="letter">G</button>
+                  <button type="button" class="char-btn letter-btn" data-char="H" data-type="letter">H</button>
+                  <button type="button" class="char-btn letter-btn" data-char="I" data-type="letter">I</button>
+                  <button type="button" class="char-btn letter-btn" data-char="J" data-type="letter">J</button>
+                  <button type="button" class="char-btn letter-btn" data-char="K" data-type="letter">K</button>
+                  <button type="button" class="char-btn letter-btn" data-char="L" data-type="letter">L</button>
+                  <button type="button" class="char-btn letter-btn" data-char="M" data-type="letter">M</button>
+                  <button type="button" class="char-btn letter-btn" data-char="N" data-type="letter">N</button>
+                  <button type="button" class="char-btn letter-btn" data-char="O" data-type="letter">O</button>
+                  <button type="button" class="char-btn letter-btn" data-char="P" data-type="letter">P</button>
+                  <button type="button" class="char-btn letter-btn" data-char="Q" data-type="letter">Q</button>
+                  <button type="button" class="char-btn letter-btn" data-char="R" data-type="letter">R</button>
+                  <button type="button" class="char-btn letter-btn" data-char="S" data-type="letter">S</button>
+                  <button type="button" class="char-btn letter-btn" data-char="T" data-type="letter">T</button>
+                  <button type="button" class="char-btn letter-btn" data-char="U" data-type="letter">U</button>
+                  <button type="button" class="char-btn letter-btn" data-char="V" data-type="letter">V</button>
+                  <button type="button" class="char-btn letter-btn" data-char="W" data-type="letter">W</button>
+                  <button type="button" class="char-btn letter-btn" data-char="X" data-type="letter">X</button>
+                  <button type="button" class="char-btn letter-btn" data-char="Y" data-type="letter">Y</button>
+                  <button type="button" class="char-btn letter-btn" data-char="Z" data-type="letter">Z</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="button-group">
+            <button type="submit" class="auth-btn login-btn">Login</button>
+            <button type="button" class="auth-btn signup-btn" id="toRegister">Register</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Register Form -->
+    <div class="auth-container hidden" id="registerView">
+      <div class="auth-card">
+        <h2>Register</h2>
+        <form id="registerForm">
+          <div class="input-group">
+            <label for="reg-username">Username</label>
+            <input type="text" id="reg-username" placeholder="Create Username" required>
+          </div>
+          <div class="input-group">
+            <label for="reg-password">Password</label>
+            <input type="password" id="reg-password" placeholder="Create Password" required>
+          </div>
+          
+          <div class="character-buttons">
+            <div class="buttons-compact">
+              <div class="button-section">
+                <h4>Numbers</h4>
+                <div class="button-row">
+                  <button type="button" class="char-btn number-btn reg-char-btn" data-char="0" data-type="number">0</button>
+                  <button type="button" class="char-btn number-btn reg-char-btn" data-char="1" data-type="number">1</button>
+                  <button type="button" class="char-btn number-btn reg-char-btn" data-char="2" data-type="number">2</button>
+                  <button type="button" class="char-btn number-btn reg-char-btn" data-char="3" data-type="number">3</button>
+                  <button type="button" class="char-btn number-btn reg-char-btn" data-char="4" data-type="number">4</button>
+                  <button type="button" class="char-btn number-btn reg-char-btn" data-char="5" data-type="number">5</button>
+                  <button type="button" class="char-btn number-btn reg-char-btn" data-char="6" data-type="number">6</button>
+                  <button type="button" class="char-btn number-btn reg-char-btn" data-char="7" data-type="number">7</button>
+                  <button type="button" class="char-btn number-btn reg-char-btn" data-char="8" data-type="number">8</button>
+                  <button type="button" class="char-btn number-btn reg-char-btn" data-char="9" data-type="number">9</button>
+                </div>
+              </div>
+              
+              <div class="button-section">
+                <h4>Letters</h4>
+                <div class="button-row">
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="A" data-type="letter">A</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="B" data-type="letter">B</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="C" data-type="letter">C</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="D" data-type="letter">D</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="E" data-type="letter">E</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="F" data-type="letter">F</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="G" data-type="letter">G</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="H" data-type="letter">H</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="I" data-type="letter">I</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="J" data-type="letter">J</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="K" data-type="letter">K</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="L" data-type="letter">L</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="M" data-type="letter">M</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="N" data-type="letter">N</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="O" data-type="letter">O</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="P" data-type="letter">P</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="Q" data-type="letter">Q</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="R" data-type="letter">R</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="S" data-type="letter">S</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="T" data-type="letter">T</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="U" data-type="letter">U</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="V" data-type="letter">V</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="W" data-type="letter">W</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="X" data-type="letter">X</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="Y" data-type="letter">Y</button>
+                  <button type="button" class="char-btn letter-btn reg-char-btn" data-char="Z" data-type="letter">Z</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="button-group">
+            <button type="submit" class="auth-btn register-btn">Register</button>
+            <button type="button" class="auth-btn login-btn" id="toLogin">Back to Login</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+<script src="login.js"></script>
+</body>
+</html>
+
